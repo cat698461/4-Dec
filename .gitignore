@@ -1,0 +1,7 @@
+# 环境变量 / 敏感信息，禁止上传仓库
+.env.local
+.env
+.env.*.local
+
+# 依赖目录
+node_modules/
