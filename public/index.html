@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 留言簿</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>AI 留言簿</h1>
+      <p>写下你的留言，AI 会自动判断情感、过滤不当内容并回复一句话。</p>
+    </header>
+
+    <section class="card form-card">
+      <form id="message-form">
+        <div class="field">
+          <div class="field-header">
+            <label for="author">昵称</label>
+            <span id="author-count" class="char-count">0 / 20</span>
+          </div>
+          <input id="author" name="author" type="text" maxlength="20" placeholder="怎么称呼你？（最多 20 字）" autocomplete="off" />
+        </div>
+        <div class="field">
+          <div class="field-header">
+            <label for="content">留言内容</label>
+            <span id="content-count" class="char-count">0 / 500</span>
+          </div>
+          <textarea id="content" name="content" rows="3" maxlength="500" placeholder="分享一句话给大家……（最多 500 字）"></textarea>
+        </div>
+        <button type="submit" id="submit-btn">提交留言</button>
+        <p id="status" class="status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>留言列表</h2>
+      <div id="message-list" class="list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
